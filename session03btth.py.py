@@ -16,7 +16,7 @@ while choice:
         ---------------------------
         Nhân viên {staff_count + 1}
         Tên nhân viên: {staff_name}
-        Số ngày đi làm: {day}ư
+        Số ngày đi làm: {day}
         Đánh giá chuyên cần: {rate}
         ---------------------------
         """)
@@ -24,7 +24,7 @@ while choice:
 
         
 
-    confirm = input("Tiếp tục chương trình? (y/n): ").strip().lower()
+    confirm = input("Tiếp tục chương trình? (y/n): ").strip()
     if confirm == "y":
         choice = True
     elif confirm == "n":
